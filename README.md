@@ -9,6 +9,7 @@
 - Engel García Murillo
 - Pamela Gómez Sequeira
 - Álvaro Rivas Galagarza
+- Dayana Castillo Villalobos
 
 ## Contenido
 
